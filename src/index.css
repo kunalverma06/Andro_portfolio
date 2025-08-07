@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'anzo1';
+  src: url('./assets/file2.woff2') ;
+}
+@font-face {
+  font-family: 'anzo2';
+  src: url('./assets/file3.woff2') ;
+}
+@font-face {
+  font-family: 'anzo3';
+  src: url('./assets/file1.woff2') ;
+}
+
+#page1{
+  perspective: 750px;
+}
+
+.perspective-container {
+  perspective: 3000px;
+  perspective-origin: bottom;
+}
+.scrollText { 
+  transform-style: preserve-3d;
+}
+
